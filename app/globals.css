@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&family=Lora:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #F2F0EA;
+  color: #141414;
+  font-family: 'Archivo', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-width: 1100px;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { opacity: 0.7; }
+::selection { background: #B4451F; color: #F2F0EA; }
+
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes statusPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+@keyframes caretBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+@keyframes introOut {
+  0%, 55% { transform: translateY(0); }
+  100% { transform: translateY(-100%); }
+}
+@keyframes introName {
+  0% { opacity: 0; transform: translateY(14px); }
+  18%, 70% { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+@keyframes countUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Hover utilities */
+.row-hover { transition: background 0.15s, color 0.15s; }
+.row-hover:hover { background: #141414; color: #F2F0EA; }
+.row-hover:hover .row-chev { transform: translateX(-4px); }
+.row-chev { transition: transform 0.25s ease; }
+
+.link-expand { transition: letter-spacing 0.3s ease; }
+.link-expand:hover { letter-spacing: 0.12em !important; opacity: 1 !important; }
+
+.btn-primary { transition: background 0.25s ease, transform 0.25s ease; }
+.btn-primary:hover { background: #B4451F !important; transform: translateY(-2px); opacity: 1 !important; }
+
+.btn-outline { transition: background 0.25s ease, color 0.25s ease; }
+.btn-outline:hover { background: #141414 !important; color: #F2F0EA !important; opacity: 1 !important; }
+
+.footer-cta { transition: transform 0.35s cubic-bezier(0.22,1,0.36,1); }
+.footer-cta:hover { transform: translateX(12px) !important; opacity: 1 !important; }
+
+.reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1); }
+.reveal.visible { opacity: 1; transform: none; }
+
+.nav-link { transition: opacity 0.15s; }
+
+/* Video */
+video { display: block; width: 100%; }
+
+/* Dotted bg */
+.dotted-bg {
+  background-image: radial-gradient(circle, rgba(20,20,20,0.35) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
